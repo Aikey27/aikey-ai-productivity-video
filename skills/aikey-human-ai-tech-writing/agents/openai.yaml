@@ -1,0 +1,6 @@
+interface:
+  display_name: "Aikey 人机协同写作，科技类skill"
+  short_description: "晓昕科技口播：画面抓停、专业原理、情绪递进与人机协同价值升华"
+  default_prompt: "使用 $aikey-human-ai-tech-writing，核实这个选题的核心事实，写一篇五百字以内的 Aikey 前沿资讯口播稿。"
+policy:
+  allow_implicit_invocation: true
